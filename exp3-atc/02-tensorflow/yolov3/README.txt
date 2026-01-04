@@ -1,0 +1,1 @@
+atc --framework=3 --model="yolov3_mask_100.pb" --input_shape="input_data:1,416,416,3" --input_format=NHWC --output="yolov3_mask_100" --soc_version=Ascend310B1
